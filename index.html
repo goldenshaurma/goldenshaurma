@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="SHAURMA HOUSE — сочная шаурма, свежие ингредиенты и быстрая доставка.">
+<meta name="theme-color" content="#090807">
+<title>SHAURMA HOUSE — настоящая шаурма</title>
+<style>
+:root{--bg:#090807;--panel:#14110d;--gold:#e7ad43;--gold2:#ffd47a;--text:#f7f1e7;--muted:#b7aa96;--line:#4a351b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.container{width:min(1160px,calc(100% - 42px));margin:auto}
+header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}
+.brand{font-weight:950;letter-spacing:1.6px;color:var(--gold);font-size:21px}.brand small{display:block;color:#f5e5c4;font-size:9px;letter-spacing:5px;text-align:center;margin-top:3px}
+nav{display:flex;gap:28px;color:#ddd0bd;font-size:13px;font-weight:700}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:99px;background:linear-gradient(135deg,#f6c45f,#bd7b20);color:#160e04;padding:14px 22px;font-weight:900;cursor:pointer;box-shadow:0 8px 28px #d38b2633}
+.hero{min-height:610px;display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:22px;padding:52px 0 42px;position:relative}
+.kicker{display:inline-block;border:1px solid #a97931;border-radius:99px;padding:9px 14px;color:var(--gold2);font-size:12px;letter-spacing:.5px}
+h1{font-size:clamp(48px,7vw,86px);line-height:.95;letter-spacing:-4px;margin:22px 0 18px;font-weight:950}
+h1 span,.gold{color:var(--gold)}.intro{max-width:440px;color:#c5b9a7;line-height:1.7;font-size:17px}
+.actions{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-top:28px}.quiet{color:#e5d7c2;font-size:14px;font-weight:700}
+.hero-photo{height:510px;position:relative;border-radius:30px;overflow:hidden;border:1px solid #a77732;box-shadow:0 20px 70px #000}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center}
+.hero-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#08060477,transparent 55%)}
+.photo-tag{position:absolute;z-index:2;bottom:22px;left:22px;border:1px solid #e8b44d99;background:#100d09dd;padding:12px 16px;border-radius:14px;color:#f4d18c;font-size:12px;font-weight:800;letter-spacing:1px}
+.benefits{display:flex;gap:28px;margin-top:38px;color:#d9c9b0;font-size:12px}.benefits span{display:flex;gap:8px;align-items:center}.benefits b{color:var(--gold);font-size:18px}
+.section{padding:60px 0}.section-title{text-align:center;margin-bottom:32px}.section-title h2{font-size:clamp(34px,5vw,48px);margin:0 0 9px;letter-spacing:-2px}.section-title p{color:var(--muted);margin:0}
+.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.item{border:1px solid var(--line);border-radius:22px;background:linear-gradient(150deg,#1b1711,#0e0c09);padding:13px;overflow:hidden}
+.item-photo{height:205px;border-radius:15px;overflow:hidden;background:#21180e}.item-photo img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.item:hover img{transform:scale(1.05)}
+.item h3{margin:17px 5px 7px;font-size:19px}.item p{margin:0 5px;color:#b9ad9c;font-size:13px;line-height:1.55;min-height:40px}
+.buy{display:flex;align-items:center;justify-content:space-between;margin:16px 5px 5px}.price{font-size:22px;color:var(--gold);font-weight:950}.add{background:#dca13a;border:0;border-radius:99px;padding:10px 16px;font-weight:900;cursor:pointer;color:#170e03}
+.promo{margin:38px 0 70px;border:1px solid #9c6a28;border-radius:25px;padding:30px 34px;background:radial-gradient(ellipse at 85% 50%,#5a3517 0,transparent 45%),linear-gradient(110deg,#1c130a,#0d0b08);display:flex;align-items:center;justify-content:space-between;gap:20px}
+.promo h2{font-size:clamp(26px,4vw,40px);margin:0 0 8px}.promo p{color:#c8b99f;margin:0}
+.contact{padding:35px 0 48px;border-top:1px solid #ffffff18;display:flex;justify-content:space-between;gap:20px;align-items:center}
+.contact p{color:#b7aa96;font-size:13px;margin:6px 0 0}.contact strong{color:var(--gold);letter-spacing:1px}
+footer{padding:18px 0 30px;border-top:1px solid #ffffff12;color:#827968;font-size:11px;display:flex;justify-content:space-between;gap:15px}
+.notice{color:#776c5c;font-size:10px;text-align:center;padding:0 0 18px}
+@media(max-width:800px){nav{display:none}.hero{grid-template-columns:1fr;padding-top:40px;min-height:0}.hero-photo{height:420px;grid-row:1}.hero-copy{grid-row:2}.benefits{gap:15px;flex-wrap:wrap}.menu-grid{grid-template-columns:1fr 1fr}.item-photo{height:180px}}
+@media(max-width:540px){.container{width:calc(100% - 30px)}header{height:70px}.brand{font-size:18px}.header-btn{padding:11px 15px;font-size:12px}.hero-photo{height:340px;border-radius:22px}h1{letter-spacing:-2.5px}.intro{font-size:15px}.menu-grid{grid-template-columns:1fr}.item-photo{height:220px}.promo{display:block;padding:25px 22px}.promo .btn{margin-top:20px}.contact,footer{display:block}.contact .btn{margin-top:16px}footer span{display:block;margin-top:8px}}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+  <a class="brand" href="#">SHAURMA <span>HOUSE</span><small>FRESH • HOT • REAL</small></a>
+  <nav><a href="#menu">Меню</a><a href="#about">О нас</a><a href="#delivery">Доставка</a><a href="#contacts">Контакты</a></nav>
+  <a class="btn header-btn" href="#contacts">Заказать ↗</a>
+</header>
+<main>
+<section class="hero" id="about">
+  <div class="hero-copy">
+    <span class="kicker">✦ ВКУС, КОТОРЫЙ ВЛЮБЛЯЕТ</span>
+    <h1>НАСТОЯЩАЯ<br><span>ШАУРМА</span></h1>
+    <p class="intro">Сочный вкус. Свежие ингредиенты. Щедрая начинка и фирменные соусы — готовим так, чтобы хотелось вернуться.</p>
+    <div class="actions"><a class="btn" href="#menu">Выбрать шаурму →</a><a class="quiet" href="#delivery">Узнать о доставке ↓</a></div>
+    <div class="benefits"><span><b>✧</b> Свежие продукты</span><span><b>♨</b> Готовим горячей</span><span><b>➤</b> Быстрая доставка</span></div>
+  </div>
+  <div class="hero-photo"><img src="assets/shawarma-reference.webp" alt="Аппетитная свежая шаурма с курицей и соусом"><div class="photo-tag">ГОРЯЧАЯ • СОЧНАЯ • С ЛЮБОВЬЮ</div></div>
+</section>
+<section class="section" id="menu">
+  <div class="section-title"><h2>НАШЕ <span class="gold">МЕНЮ</span></h2><p>Выбирай своего фаворита</p></div>
+  <div class="menu-grid">
+    <article class="item"><div class="item-photo"><img src="assets/shawarma-reference.webp" alt="Классическая шаурма"></div><h3>Классическая</h3><p>Курица, свежие овощи, фирменный чесночный соус.</p><div class="buy"><span class="price">от 8,90 лв.</span><button class="add" onclick="order('Классическая')">Выбрать</button></div></article>
+    <article class="item"><div class="item-photo"><img src="assets/shawarma-reference.webp" alt="Острая шаурма"></div><h3>Острая MAX</h3><p>Пряная курица, овощи и пикантный соус.</p><div class="buy"><span class="price">от 10,90 лв.</span><button class="add" onclick="order('Острая MAX')">Выбрать</button></div></article>
+    <article class="item"><div class="item-photo"><img src="assets/shawarma-reference.webp" alt="Сырная шаурма"></div><h3>Сырный микс</h3><p>Нежная начинка, расплавленный сыр и соус.</p><div class="buy"><span class="price">от 11,90 лв.</span><button class="add" onclick="order('Сырный микс')">Выбрать</button></div></article>
+  </div>
+</section>
+<section class="promo" id="delivery"><div><h2>ГОРЯЧАЯ ШАУРМА —<br><span class="gold">БЛИЖЕ, ЧЕМ КАЖЕТСЯ.</span></h2><p>Закажи любимый вкус и наслаждайся каждым кусочком.</p></div><a class="btn" href="#contacts">Условия доставки ↗</a></section>
+</main>
+<section class="contact" id="contacts"><div><strong>SHAURMA HOUSE</strong><p>Адрес и телефон заведения добавим перед запуском.</p></div><a class="btn" href="tel:+359000000000">Позвонить нам</a></section>
+<footer><span>© 2026 SHAURMA HOUSE — демо-концепт</span><span>Свежо. Сочно. По-настоящему.</span></footer>
+<p class="notice">Демонстрационный сайт: название, цены, адрес, телефон и фотографии меню нужно согласовать с владельцем заведения.</p>
+</div>
+<script>
+function order(name){alert('Вы выбрали: '+name+'. Для оформления заказа добавим актуальный номер или мессенджер заведения.')}
+</script>
+</body></html>
